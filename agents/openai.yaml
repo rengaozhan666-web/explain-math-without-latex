@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plain Math Explainer"
+  short_description: "Explain math in readable plain language instead of raw LaTeX."
+  default_prompt: "Explain this math problem for a normal learner. Avoid raw LaTeX and translate formulas into readable symbols and plain language."
