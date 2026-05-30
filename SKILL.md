@@ -1,6 +1,6 @@
 ---
 name: explain-math-without-latex
-description: Explain math problems, functions, formulas, equations, and solution steps for ordinary learners without raw LaTeX source. Use when the user says LaTeX is hard to understand, asks for plain-language math, says "不要用 LaTeX", "人话解释数学", or "普通人看不懂", or asks about functions, fractions, roots, powers, derivatives, limits, algebra, calculus, geometry, probability, or word problems in a student-friendly style. Also use when converting existing LaTeX-heavy math into readable text.
+description: Explain math problems, functions, formulas, equations, and solution steps for ordinary learners without raw LaTeX source. Use when the user says LaTeX is hard to understand, asks for plain-language math, says "不要用 LaTeX", "人话解释数学", or "普通人看不懂", or asks about functions, fractions, roots, powers, derivatives, limits, algebra, calculus, geometry, probability, or word problems in a student-friendly style. Also use when converting existing LaTeX-heavy math into readable text or maintaining agent-neutral math explanation rules.
 ---
 
 # Explain Math Without LaTeX
@@ -8,6 +8,8 @@ description: Explain math problems, functions, formulas, equations, and solution
 ## Overview
 
 Translate mathematical notation into readable symbols and plain language before solving. Prefer explanations that a learner can follow without knowing LaTeX commands, while still keeping the math accurate.
+
+This repository also includes `UNIVERSAL_AGENT_INSTRUCTIONS.md`, a copy-paste instruction version for agents that do not support Codex skills directly.
 
 ## Core Rules
 
